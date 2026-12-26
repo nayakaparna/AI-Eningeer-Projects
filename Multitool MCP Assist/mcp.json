@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "multi-tool-mcp-server": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "server/server.py"
+      ]
+    }
+  }
+}

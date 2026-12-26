@@ -1,0 +1,5 @@
+npx @modelcontextprotocol/inspector
+
+npx @modelcontextprotocol/inspector --config ./mcp.json
+
+streamlit run .\frontend\app.py

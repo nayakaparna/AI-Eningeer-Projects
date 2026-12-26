@@ -1,0 +1,19 @@
+python -m pip install --upgrade av
+
+python -m pip install --upgrade faster-whisper
+
+python -c "import av; print('PyAV version:', av.__version__)"
+
+python -m pip show faster-whisper
+
+
+python -m pip install --force-reinstall av==18.1.0
+
+python -c "import av; print(av.__version__)"
+
+
+
+after installing using pip install requirements
+
+run main.py 
+give the audio/call1.mp3
